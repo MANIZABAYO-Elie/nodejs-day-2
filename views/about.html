@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Manizabayo Elie</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#97a0b3;
+      --accent:#06b6d4;
+      --glass: rgba(255,255,255,0.04);
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,#071023 0%, #07172a 60%);
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+      line-height:1.45;
+      padding:32px;
+    }
+    .container{max-width:980px;margin:0 auto}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{
+      width:112px;height:112px;border-radius:18px;flex:0 0 112px;background:linear-gradient(135deg,var(--accent),#7c3aed);
+      display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:#051216;box-shadow:0 6px 30px rgba(2,6,23,0.6);
+    }
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:6px}
+
+    .card{background:var(--card);border-radius:14px;padding:20px;margin-top:20px;box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px}
+    .meta li{list-style:none;margin:8px 0;color:var(--muted)}
+
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .skill{background:var(--glass);padding:8px 12px;border-radius:999px;font-size:13px;color:var(--muted)}
+
+    .timeline{margin-top:8px}
+    .timeline article{padding:12px 0;border-bottom:1px dashed rgba(255,255,255,0.03)}
+    .timeline time{display:block;color:var(--muted);font-size:13px}
+
+    footer{margin-top:28px;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media (max-width:880px){
+      .grid{grid-template-columns:1fr}
+      .avatar{width:88px;height:88px;border-radius:14px}
+    }
+    a.button{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#7c3aed);color:#031219;text-decoration:none;font-weight:600}
+
+    /* simple form styles */
+    .contact-form input,.contact-form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    .contact-form textarea{min-height:110px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">ME</div>
+      <div>
+        <h1>Manizabayo Elie — Full‑Stack Developer & Automotive Tech</h1>
+        <p class="lead">I build reliable web apps and practical vehicle systems — blending backend logic with clean frontend interfaces. Focused on teaching, tools, and real-world projects.</p>
+        <div style="margin-top:12px">
+          <a class="button" href="#contact">Hire / Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <h2>About Me</h2>
+          <p style="color:var(--muted)">I bring together 5 years of hands‑on automotive technology experience and web development skills. I enjoy turning complex problems into simple, testable solutions — whether that’s diagnosing an engine system or designing a user-friendly dashboard.</p>
+        </section>
+
+        <section class="card">
+          <h2>What I Do</h2>
+          <ul style="color:var(--muted)">
+            <li>Build full‑stack web applications with practical UX.</li>
+            <li>Create teaching materials: slides, quizzes, and practical checklists.</li>
+            <li>Design small tools and MVPs: saving apps, task trackers, and utilities.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Experience & Timeline</h2>
+          <div class="timeline">
+            <article>
+              <strong>Automotive Technician — 5 years</strong>
+              <time>2019 — Present</time>
+              <p style="color:var(--muted)">Hands‑on repairs, diagnostics, and teaching workshops on car body work and engine auxiliary systems.</p>
+            </article>
+            <article>
+              <strong>Web Development — Ongoing</strong>
+              <time>2023 — Present</time>
+              <p style="color:var(--muted)">Building web apps with HTML/CSS/JS and React + TypeScript. Focus on small, useful projects and teaching others.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Contact</h2>
+          <form id="contact" class="contact-form" onsubmit="event.preventDefault();alert('This is a demo form — replace with real backend.');">
+            <label style="display:block;margin-bottom:6px;color:var(--muted)">Your name</label>
+            <input type="text" placeholder="Your name" required>
+            <label style="display:block;margin:10px 0 6px;color:var(--muted)">Message</label>
+            <textarea placeholder="Say hi — describe the project or question"></textarea>
+            <div style="margin-top:10px;text-align:right">
+              <button class="button" type="submit">Send</button>
+            </div>
+          </form>
+        </section>
+
+      </main>
+
+      <aside>
+        <div class="card">
+          <h3>Quick facts</h3>
+          <ul class="meta">
+            <li>Location: Kigali, Rwanda</li>
+            <li>Availability: Part‑time / Project basis</li>
+            <li>Email: <span style="color:var(--accent)">you@example.com</span></li>
+          </ul>
+
+          <h4 style="margin-top:12px">Skills</h4>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS (Flex/Grid)</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">React</span>
+            <span class="skill">TypeScript</span>
+            <span class="skill">Node.js</span>
+            <span class="skill">Automotive Repair</span>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3>Projects</h3>
+          <ul style="color:var(--muted)">
+            <li>SaveSmart — savings tracker (MVP)</li>
+            <li>Team Task Tracker — React + TypeScript project</li>
+            <li>Course materials for AUTBW 301 — Car Body Work</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3>Social</h3>
+          <p style="color:var(--muted)">Share or follow:</p>
+          <p style="margin-top:6px"><a href="#" style="color:var(--accent);text-decoration:none">GitHub</a> · <a href="#" style="color:var(--accent);text-decoration:none">LinkedIn</a> · <a href="#" style="color:var(--accent);text-decoration:none">Twitter</a></p>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <p>Made with care — feel free to edit this page or ask me to customize it (colors, layout, content, or export to PDF).</p>
+    </footer>
+  </div>
+</body>
+</html>
